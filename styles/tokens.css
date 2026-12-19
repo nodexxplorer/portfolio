@@ -1,0 +1,33 @@
+/* Design tokens. Dark is the default; [data-theme="light"] overrides it. */
+:root {
+  --bg: #050505;
+  --fg: #f5f5f5;
+  --mut: #a3a3a3;
+  --line: #2a2a2a;
+  --grid: #1c1c1c;
+  --logo-filter: invert(1);
+  --logo-blend: screen;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  --max: 1280px;
+  --pad: 48px;
+  --radius: 8px;
+  color-scheme: dark;
+}
+
+[data-theme="light"] {
+  --bg: #fafafa;
+  --fg: #0a0a0a;
+  --mut: #525252;
+  --line: #d4d4d4;
+  --grid: #e5e5e5;
+  --logo-filter: none;
+  --logo-blend: multiply;
+  color-scheme: light;
+}
+
+@media (max-width: 720px) {
+  :root { --pad: 20px; }
+}
