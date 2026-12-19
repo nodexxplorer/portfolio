@@ -60,16 +60,6 @@ export const projects: Project[] = [
       "The frontend is a React 19 and TypeScript app that works offline as a PWA. It talks to a Go API built on Gin, backed by PostgreSQL 16 for data, Redis for caching and Cloudflare R2 for file storage. Access is controlled with JWT-based role permissions across eight user roles, and fees can be paid through Nigerian gateways: OPay and Paystack.",
   },
   {
-    slug: "clipx",
-    name: "ClipX",
-    label: "STREAMING",
-    category: "Platform",
-    summary: "Movie and series streaming platform.",
-    tags: ["Streaming"],
-    details: [{ label: "Type", value: "Streaming platform" }],
-    overview: "A streaming platform for movies and series.",
-  },
-  {
     slug: "ebereoma-technologies",
     name: "EbereOma Technologies",
     label: "CLIENT",
@@ -102,22 +92,50 @@ export const projects: Project[] = [
       "The pipeline ingests VIIRS Nightfire data and exposes it through an API and a dashboard. It is designed scale-first: the paper's main contribution is how the pipeline scales, rather than the detection method itself.",
   },
   {
-    slug: "attendance-system",
-    name: "Attendance System",
-    label: "GO",
+    slug: "savaye",
+    name: "Savaye",
+    label: "PLATFORM",
     category: "Platform",
-    summary:
-      "Class attendance verified with phone biometrics: Face ID, fingerprint or passcode.",
-    tags: ["Go", "Biometrics"],
+    summary: "Software project hosted on GitHub.",
+    tags: ["GitHub"],
     details: [
-      { label: "Backend", value: "Go" },
-      { label: "Clients", value: "React web, React Native mobile" },
-      { label: "Scope", value: "One department" },
+      { label: "Repository", value: "github.com/nodexxplorer/Savaye" },
+    ],
+    overview: "Project repository at github.com/nodexxplorer/Savaye.",
+    links: [{ label: "GitHub", href: "https://github.com/nodexxplorer/Savaye" }],
+  },
+  {
+    slug: "oldwyn",
+    name: "Oldwyn",
+    label: "E-COMMERCE",
+    category: "Platform",
+    summary: "Multi-page e-commerce storefront with shop, product, cart, checkout and account flows.",
+    tags: ["E-commerce", "HTML", "CSS"],
+    details: [
+      { label: "Type", value: "E-commerce storefront" },
+      { label: "Pages", value: "Shop, Product, Cart, Checkout, Profile" },
     ],
     overview:
-      "An attendance system for a single department that authenticates students through their phone: Face ID, fingerprint, or the device passcode, whichever the phone has.",
+      "A multi-page e-commerce web storefront covering product browsing, cart management, checkout, user login and profile pages.",
+    links: [{ label: "GitHub", href: "https://github.com/nodexxplorer/oldwyn" }],
+  },
+  {
+    slug: "stock-management-system",
+    name: "Stock Management System",
+    label: "GO",
+    category: "Platform",
+    summary: "Go and PostgreSQL backend service for tracking inventory, products, warehouses and orders.",
+    tags: ["Go", "PostgreSQL", "API"],
+    details: [
+      { label: "Backend", value: "Go" },
+      { label: "Database", value: "PostgreSQL" },
+      { label: "Scope", value: "Inventory & warehouse API" },
+    ],
+    overview:
+      "A stock management system for tracking products, inventory levels, warehouses and transactions, built collaboratively with a dedicated Go and PostgreSQL backend service.",
     approach:
-      "A Go backend serves a React web app and a React Native mobile app. Lecturers can also use an external fingerprint scanner as a check-in terminal, alongside students checking in from their own phones.",
+      "Exposes RESTful HTTP handlers for inventory quantity tracking, reservations and expiring stock, alongside product catalog management, purchase orders, stock movements, stocktakes and warehouse transfers.",
+    links: [{ label: "GitHub", href: "https://github.com/nodexxplorer/stock-management-system" }],
   },
 ];
 
