@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import Image from "next/image";
 import { site, terminal } from "@/lib/content";
 
 type TypedVars = CSSProperties & { "--n": number; "--dur": string; "--delay": string };
@@ -17,8 +18,7 @@ export default function Hero() {
   return (
     <section className="hero">
       <div className="hero__grid" aria-hidden="true" />
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img className="hero__mark" src="/logo.png" alt="" aria-hidden="true" />
+      <Image className="hero__mark" src="/logo.png" alt="" width={768} height={512} aria-hidden="true" priority />
       <div className="hero__inner">
         <div className="hero__copy">
           <div className="terminal mono" aria-label="Terminal intro">
@@ -46,8 +46,7 @@ export default function Hero() {
         <figure className="portrait">
           <div className="portrait__ring" aria-hidden="true" />
           <div className="portrait__frame">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/portrait.jpg" alt={site.person} width={1000} height={1200} />
+            <Image src="/portrait.jpg" alt={site.person} width={820} height={912} priority />
             <div className="portrait__scan" aria-hidden="true" />
           </div>
           <figcaption className="portrait__caption mono">

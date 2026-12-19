@@ -8,8 +8,8 @@
   --logo-filter: invert(1);
   --logo-blend: screen;
 
-  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SFMono-Regular", Menlo, monospace;
 
   --max: 1280px;
   --pad: 48px;
@@ -26,6 +26,10 @@
   --logo-filter: none;
   --logo-blend: multiply;
   color-scheme: light;
+}
+
+@media (max-width: 1024px) {
+  :root { --pad: 28px; }
 }
 
 @media (max-width: 720px) {

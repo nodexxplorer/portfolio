@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Cta from "@/components/Cta";
 import { facts, site, timeline } from "@/lib/content";
 
@@ -17,8 +18,7 @@ export default function AboutPage() {
             certifications.
           </p>
         </div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="portrait-plain" src="/portrait.jpg" alt={site.person} width={1000} height={1200} />
+        <Image className="portrait-plain" src="/portrait.jpg" alt={site.person} width={820} height={912} priority />
       </section>
 
       <section className="wrap facts">
